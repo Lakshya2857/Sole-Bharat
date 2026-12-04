@@ -40,4 +40,5 @@ const registerUser = asyncHandler(async (req, res) => {
         throw new apiError("400", "Avater Field Is Required!!!")
     }
 
+
 })
